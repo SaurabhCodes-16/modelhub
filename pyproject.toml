@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "modelhub"
+version = "0.1.0"
+description = "Cross-model session handoff & context hub for Claude Code, Antigravity/Gemini, and Codex"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+hub = "modelhub.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["modelhub*"]

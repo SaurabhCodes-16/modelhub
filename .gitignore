@@ -1,0 +1,10 @@
+# Local handoff state: contains session text and machine paths
+.hub/
+
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+dist/
+.env
+.venv/
